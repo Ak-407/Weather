@@ -1,17 +1,7 @@
-import React from "react";
-import 'bootstrap';
-import 'bootstrap/dist/css/bootstrap.css';
-import 'bootstrap/dist/js/bootstrap.js';
-import Navbar from "./navbar";
-import Content from "./Content"
+import React from 'react';
+import Navbar from './navbar';
+import Content from './Content';
 
-function Home() {
-  return (<>
-  <Navbar />
-  <Content />
-  
-  
-  </>)
+export default function Home() {
+  return <><Navbar /><Content /><footer className="weather-footer">Weather data from <a href="https://open-meteo.com/">Open-Meteo</a> · City names from <a href="https://www.geonames.org/">GeoNames</a></footer></>;
 }
-
-export default Home;
